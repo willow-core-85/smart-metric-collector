@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-metric-collector"
+version = "0.3.9"
+description = "Lightweight Python CLI utility (8e93b2) for metric collector with clean stdout formatting."
+authors = [{ name = "willow-core-85" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+metric-collector = "metric_collector.cli:main"
